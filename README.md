@@ -122,4 +122,4 @@ Contributions, bug reports, and feature suggestions are welcome! Feel free to op
 
 If you found this tool useful, consider giving the repository a **Star** (⭐)!
 
-<!-- sync-activity: 2026-12-13T17:00:13Z (e728d595) -->
+<!-- sync-activity: 2026-12-13T17:00:30Z (c5f93e16) -->
